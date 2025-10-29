@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.box1 {
+  height: 300px;
+  width: 300px;
+  background-color: crimson;
+}
+
+.box2 {
+  height: 300px;
+  width: 300px;
+  background-color: skyblue;
+  margin-bottom: 10vh;
+}
+
+.box {
+  height: 300px;
+  width: 300px;
+  background-color: crimson;
+}
+
+h1 {
+  color: red;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.box3 {
+  height: 300px;
+  width: 300px;
+  background-color: green;
+}
+
+.box4 {
+  height: 300px;
+  width: 300px;
+  background-color: royalblue;
+}
+
+.box5 {
+  height: 300px;
+  width: 300px;
+  background-color: pink;
+}

@@ -1,0 +1,89 @@
+✅ GSAP (GreenSock Animation Platform) – JavaScript Animation Library
+
+🔹 Definition:
+GSAP ek high-performance JavaScript animation library hai jo DOM elements, SVG, canvas, CSS properties, and more ko smoothly animate karne ke liye use hoti hai.
+Ye animation ke liye web developers ka go-to tool ban chuki hai due to its performance, control, aur cross-browser consistency.
+
+
+🚀 Why Use GSAP?
+Feature	                      Description
+🔄 High-performance	          Fast and optimized even on older devices
+🔧 Fine control	              Timeline-based control, easing, delays
+🎯 Precise timing	            Microsecond-level control over animations
+🌐 Cross-browser support	    Works consistently across all major browsers
+✅ Works with	               HTML, CSS, SVG, Canvas, React, Vue, WebGL, etc.
+
+
+
+
+📦 Installation
+✅ CDN:
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+
+✅ NPM:
+npm install gsap
+
+
+✅ Basic Example
+<div class="box"></div>
+<script>
+  gsap.to(".box", {
+    x: 200,
+    duration: 2,
+    backgroundColor: "red",
+    borderRadius: "50%",
+    ease: "power2.out"
+  });
+</script>
+👉 Yeh code .box element ko 200px right move karega, 2 seconds mein red bana dega aur uske corners round karega.
+
+🧠 Common GSAP Methods:
+Method	          Description
+gsap.to()         Animate to target values
+gsap.from()	      Animate from starting values
+gsap.fromTo()	    Animate from one value to another
+gsap.timeline()	  Chain multiple animations
+gsap.set()	      Instantly set properties (no animation)
+.add()	          Add animations to a timeline
+.repeat()	        Repeat animation
+
+🎞️ Timeline Example (Sequenced Animation):
+const tl = gsap.timeline();
+tl.to(".box", { x: 100, duration: 1 })
+  .to(".box", { y: 100, duration: 1 })
+  .to(".box", { rotation: 360, duration: 1 });
+
+
+🎨 Animate SVG Example
+gsap.to("svg path", { strokeDashoffset: 0, duration: 2 });
+
+
+🛠️ Use with React/Vue/Next.js:
+GSAP React ke saath bhi easily integrate hota hai (often with useEffect() for triggering animations on mount).
+
+
+
+💡 Real-World Use-Cases:
+Page load animations
+Scroll-triggered animations (with ScrollTrigger plugin)
+Banner ads
+Animated charts
+Interactive UIs (menus, sliders, transitions)
+
+
+🧩 Popular GSAP Plugins:
+ScrollTrigger: Scroll-based animations
+MotionPathPlugin: Animate along custom paths
+Draggable: Make elements drag-and-drop
+SplitText: Animate individual words/letters
+
+🔚 Summary:
+Topic	Info
+Full Form	GreenSock Animation Platform
+Use	Web animation library
+Best for	Complex, performant, and smooth animations
+React-friendly?	✅ Yes
+Learning Curve	Moderate (very beginner-friendly docs)
+Website	https://greensock.com/gsap/
+
